@@ -1,0 +1,7 @@
+tupla = ("cachorro", "janela", "carro", "livro", "sapato", "telefone", "garrafa", "pessoa", "cadeira", "computador")
+
+for p in tupla:
+    print(f'\nNa palavra {p} temos: ', end=' ')
+    for letra in p:
+        if letra.lower() in 'aeiou':
+            print(letra, end=' ')
